@@ -1,0 +1,1 @@
+Important steps, pre-processing steps, why data is relevant and believeable 
