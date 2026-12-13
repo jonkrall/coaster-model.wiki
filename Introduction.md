@@ -1,1 +1,1 @@
-outline problem statement, necessary context, table of contents with links
+Our project's objective is to create a new amusement park with a total of four roller coasters. We want to select a proper variety of roller coasters and predict how the coasters will be received by our future customers. We utilized the K-means algorithm to decide on which types of roller coasters we would add into our amusement park, and a Gradient Boosted Model (GBM) to predict the selected rides' rating based on ride stats (height, top speed, etc.). 
