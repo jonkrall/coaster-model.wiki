@@ -1,7 +1,0 @@
-* [[Home|https://github.com/jonkrall/coaster-model/wiki]]
-* [[Display Title|Page-Slug]]
-* [[Display Title|Page-Slug]]
-* [[Display Title|Page-Slug]]
-* [[Display Title|Page-Slug]]
-* [[Display Title|Page-Slug]]
-* [[Display Title|Page-Slug]]
