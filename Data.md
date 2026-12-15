@@ -1,5 +1,7 @@
 # Source
-Data was sourced from [Captain Coaster](https://captaincoaster.com/en/).
+Data was sourced from [Captain Coaster](https://captaincoaster.com/en/). Roller coaster statistics are generally made public for marketing purposes, so reliable data is easy to find and compile.
+
+For the amount of data, the site has over 2,000 different coasters in its database, and over 900,000 user ratings for rides, giving a large sample of data to work with.
 
 # Features
 Features included in the raw data are
@@ -14,6 +16,13 @@ Features included in the raw data are
 | Launch | Categorical | Way the ride is propelled (lift hill, magnetic launch, etc.) |
 | Restraint | Categorical | Style of restraints used on the ride |
 | Manufacturer | Categorical | Manufacturer of the ride |
+
+# Target Data
+There are two forms of target data in the dataset
+### 1. Rating system
+Standard 5-star rating system a user can assign to each coaster
+### 2. Duel score
+A user is presented with a random pair of coasters on the site and asked to choose which one is better. Duel score for a coaster is the percentage of these "duels" that it has won
 
 # Preprocessing
 ## Missing values
