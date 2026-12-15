@@ -1,9 +1,11 @@
 # K-means
 ## Why was K-means clustering selected?
-We believed K-means clustering would be effective method of finding the coaster relationships we were looking for. The 2D plots that we created through clustering clearly showed us the four kinds of roller coasters to include in our park. The clustering results are also easily interpreted, which works well in a presentation format. K-means handles the numerical features of the data set well, with our main features leveraged being top speed (MPH), height (ft), and inversions. We can also validate our clusters using Within Cluster Variation (WCV) to ensure that the clustering captures the true relationships and not random noise.
+We believed K-means clustering would be effective method of finding the coaster relationships we were looking for, using an unsupervised learning model. The 2D plots that we created through clustering clearly showed us the four kinds of roller coasters to include in our park. The clustering results are also easily interpreted, which works well in a presentation format. K-means handles the numerical features of the data set well, with our main features leveraged being top speed (MPH), height (ft), and inversions. We can also validate our clusters using Within Cluster Variation (WCV) to ensure that the clustering captures the true relationships and not random noise.
 
 ### Feature selection
- 
+Many tests were performed with different features to find relationships. Feature combinations were based on low correlation, and how important certain features are with roller coasters. The combination of top speed and inversions was one of the first that was tested due to its low correlation and feature importance. We tested around ten different combinations of features, with many giving meager results that did not show clear relationships due to high correlation, or when comparing two features with a large difference in numerical range and variance.
+
+
 # Gradient Boosting
 ## Why was Gradient Boosting chosen?
 For supervised learning regression models, we first had to decided between linear regression and tree-based models. Out of these two, tree based models seemed better for this application, since the data is expected to be fairly nonlinear due to many of the features being converted from categorical variables.
