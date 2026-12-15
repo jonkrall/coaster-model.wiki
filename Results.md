@@ -6,7 +6,7 @@ Through the K-means method we were able to find four types of coasters to includ
 
 ## Bad results
 
-Some of our tests performed poorly, such as when leveraging top speed and height. The features are already highly correlated, which gives the resulting plot a linear plotted line. We utilized three clusters for this test, as plotting a fourth would not have given us any additional insight into any relaitonships. We can the family/child cluster (teal), and the hyper coasters (purple) but the clusters have a lot of variation and do not accurately show the relationships like the previous plot.
+Some of our tests performed poorly, such as when leveraging top speed and height. The features are already highly correlated, which gives the resulting plot a linear plotted line. We utilized three clusters for this test, as plotting a fourth would not have given us any additional insight into any relaitonships. We can try to stratify the family/child cluster (teal), and the hyper coasters (purple) but the clusters have a lot of variation and do not accurately show the relationships like the previous plot.
 
 <img src="https://github.com/jonkrall/coaster-model/blob/dev/K_means_linear.png?raw=true" alt="K-means Clustering" width="400">
 
