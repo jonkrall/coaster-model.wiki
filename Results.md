@@ -1,6 +1,6 @@
 # K-means clustering results
 ## Good results
-Through the K-means method we were able to find four types of coasters to include in our amusement park. The different types were family/child (orange), high inversion (blue), midsize wooden (purple), and hyper coasters (green). As seen in the plot below, the features leverages were top speed and inversions, which gave us the clearest division between the clusters. These features were used because of their low correlation, and was one of the first tests performed due to how important the features can be for a roller coaster.
+Through the K-means method we were able to find four types of coasters to include in our amusement park. The different types were family/child (orange), high inversion (blue), midsize wooden (purple), and hyper coasters (green). As seen in the plot below, the features leverages were top speed and inversions, which gave us the clearest division between the clusters. 
 
 The types of coasters in the plot below:
 | Type | Color |
