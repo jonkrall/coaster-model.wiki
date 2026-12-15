@@ -51,6 +51,6 @@ The coaster type and whether it is launched or not do not play a large part in e
 
 We can use a double lift chart in order to evaluate whether the hyperparameter tuning method we used was effective at creating a more accurate model. Comparing our tuned model to the basic model used to get a baseline for the number of trees:
 
-<img width="576" height="454" alt="image" src="https://github.com/user-attachments/assets/e78789ed-de08-458c-9708-c6d30ba5fb54" />
+<img width="567" height="454" alt="image" src="https://github.com/user-attachments/assets/9eee83de-e62a-4aab-bf5e-22746bb4fc93" />
 
 We see that our tuned model has a systemic advantage over the untuned model, especially when it comes to evaluating lower-rated rides.
