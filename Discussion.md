@@ -10,6 +10,9 @@ The K-means method facilitated the extrapolation of relationships between featur
 
 We also found interesting results through clustering, like how the family/child coasters remain a mainstay of many amusement parks because of their appeal to a large selection of customers.
 
+## Future Feature selection
+Features were selected for our testing based on low combination correlation. Many tests were conducted to find the best feature combinations. In the future it may be more appealing to use K-means across multiple selections of features to find combinations with low cluster variance. Post clustering feature importance could be included to check which features drove seperation in clustering results.
+
 # Gradient Boosting Discussion
 ## Was Gradient Boosting a good choice?
 Ultimately, the gradient boosting model was fairly successful when it came to predicting the rating of a ride. However, it may not have been the most efficient way to build a predictive model for this data.
