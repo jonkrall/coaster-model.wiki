@@ -32,11 +32,13 @@ The metrics for the model evaluated on the test data are
 |MSE | 0.223 |
 | R^2 | 0.7397 |
 
+This fairly high R^2 value indicates that our model is able to explain quite a large portion of the variance in the rating of a roller coaster.
+
 Looking at a lift chart for the test data:
 
 <img width="567" height="454" alt="image" src="https://github.com/user-attachments/assets/3a20116d-c611-4f5f-a086-c0d77dca4dcc" />
 
-The actual matches with the predicted rather well, with a total spread of approximately ~2.75 across the predicted and actuals.
+The actual matches with the predicted rather well, with a total spread of approximately ~2.75 across the predicted and actual.
 These results mean that this model is fairly reliable at predicting the rating of a coaster given only the input parameters.
 
 ### Variable Importance
