@@ -26,7 +26,7 @@ A user is presented with a random pair of coasters on the site and asked to choo
 
 # Preprocessing
 ## Missing values
-A large number of rides (~35%) of rides in the original database had missing values in one of the features. For the vast majority of the rides with missing values, their missing values included missing data for the three "critical" features: height, top speed, and length. Since these values are crucial for the specifications of a new ride, we decided to remove all rides with missing values from our processed dataset, leaving us with 1,331 remaining rides. We felt that this was still an adequate sample for our modeling, so we proceeded with our data processing from there.
+A large number of rides (~35%) in the original database had missing values in one of the features. For the vast majority of the rides with missing values, three "critical" features were typically missing: height, top speed, and length. Since these values are crucial for the specifications of a new ride, we decided to remove all rides with missing values from our processed dataset, leaving us with 1,331 remaining rides. We felt that this was still an adequate sample for our modeling, so we proceeded with our data processing from there.
 
 ## Numeric Conversions
 To be able to use all features in the models, we had to convert the categorical features into numerical features. These conversion were done using varying strategies.
@@ -60,3 +60,6 @@ One feature that could have helped in the analysis is data about the cost of eac
 
 ## Potential leakage
 One possible issue could be leakage when it comes to ride clones. There are certain ride models that are cloned quite often (e.g. Vekoma Boomerang with >50 installations). These cloned rides count as separate entries in the database, and could be seen as leakage if they appear in both the train and test sets. However, this is likely not an issue, because even if the rides have the same design there will often be some manufacturing differences when they are actually built, justifying separate ratings for them.
+
+## Potentially Unrepresentative Sample
+The users who rate roller coasters on Captain Coaster may not be representative of the visitors who drive a coaster's popularity and a park's attendance. Reviewers on enthusiast platforms tend to be frequent riders who prefer intense rides, while a large share of a park's actual visitors (families with young children in particular) rarely write reviews and are often too short to ride the coasters most valued by enthusiasts. Family and junior coasters may therefore matter far more to a park's attendance and revenue than their scores suggest. Our models should be read as predicting enthusiast opinion, not popularity, ridership, or commercial value, and the relationships they learn (e.g., between height or speed and score) may partly reflect who the reviewers are rather than broad appeal.
