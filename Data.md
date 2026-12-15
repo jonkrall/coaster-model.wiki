@@ -26,7 +26,7 @@ A user is presented with a random pair of coasters on the site and asked to choo
 
 # Preprocessing
 ## Missing values
-A large number of rides in the original dataset had missing values
+A large number of rides (~35%) of rides in the original database had missing values in one of the features. For the vast majority of the rides with missing values, their missing values included missing data for the three "critical" features: height, top speed, and length. Since these values are crucial for the specifications of a new ride, we decided to remove all rides with missing values from our processed dataset, leaving us with 1,331 remaining rides. We felt that this was still an adequate sample for our modeling, so we proceeded with our data processing from there.
 
 ## Numeric Conversions
 To be able to use all features in the models, we had to convert the categorical features into numerical features. These conversion were done using varying strategies.
