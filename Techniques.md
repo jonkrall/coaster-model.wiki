@@ -12,9 +12,11 @@ Out of the two tree based models, gradient boosting was chosen because there wer
 The data was split into training and test sets at a ratio of 2/3 training data, 1/3 test data
 
 ### Number of trees
-To get an estimate for the number of trees that should be used in the GBM, a singular model was created and shows the MSE as the number of estimators increases.
-# INSERT CHART HERE
-According to this chart, the test set evaluation reaches its minimum value at approximately n = 60 trees, which gives a base point to start from when testing many more combinations of hyperparameters.
+To get an estimate for the number of trees that should be used in the GBM, a singular model was created to evaluate the MSE as the number of estimators increased.
+
+<img width="567" height="454" alt="image" src="https://github.com/user-attachments/assets/67d716d8-1d12-4cc1-b649-947acc9b3e5e" />
+
+According to the chart, the test set evaluation reaches its minimum value at approximately n = 30 trees, which gives a base point to start from when testing many more combinations of hyperparameters.
 
 ### Training evaluation
 In order to not overfit on the test data, when tuning hyperparameters a 5-fold cross-validation was used to evaluate how well a model performed without using the test data.
