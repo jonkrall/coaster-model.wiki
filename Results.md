@@ -14,3 +14,43 @@ Some of our tests performed poorly, such as when leveraging top speed and height
 
 Through this method we were also able to find the count of different coasters types at amusement parks. Despite family/child coasters having low stats and relatively low overall ratings, they still come out to be the most utilized type of coaster, due to the customer base that amusement parks have, being that of families with young children.
 
+# Gradient Boosting results
+### Final hyperparameters
+For our final GBM model after the converging grid, we arrived at the hyperparameters:
+| Hyperparameter | Value |
+| ------ | ------ |
+| Number of estimators | 73 |
+| Learning rate | 0.1485 |
+| Max Depth | 6 |
+| Minimum samples per leaf | 6 |
+| Subsample ratio | 0.8587 |
+
+### Model Evaluation
+The metrics for the model evaluated on the test data are
+| Metric | Value |
+| - | - |
+|MSE | 0.223 |
+| R^2 | 0.7397 |
+
+Looking at a lift chart for the test data:
+
+<img width="567" height="454" alt="image" src="https://github.com/user-attachments/assets/3a20116d-c611-4f5f-a086-c0d77dca4dcc" />
+
+The actual matches with the predicted rather well, with a total spread of approximately ~2.75 across the predicted and actuals.
+These results mean that this model is fairly reliable at predicting the rating of a coaster given only the input parameters.
+
+### Variable Importance
+We can use the splits that the GBM used to reduce the MSE in order to create a percentage of MSE reduction explained per variable, which gives a rating of variables importance. 
+
+<img width="705" height="454" alt="image" src="https://github.com/user-attachments/assets/c2e2339f-df35-4d4b-bee0-0ea6856041f0" />
+
+This chart indicates that the top speed of a roller coaster is the most important variable when it comes to its overall rating. Other variables like length manufacturer popularity, and height also play a lesser, but still significant role.
+The coaster type and whether it is launched or not do not play a large part in explaining the rating of a roller coaster.
+
+### Evaluation of Tuning
+
+We can use a double lift chart in order to evaluate whether the hyperparameter tuning method we used was effective at creating a more accurate model. Comparing our tuned model to the basic model used to get a baseline for the number of trees:
+
+<img width="576" height="454" alt="image" src="https://github.com/user-attachments/assets/e78789ed-de08-458c-9708-c6d30ba5fb54" />
+
+We see that our tuned model has a systemic advantage over the untuned model, especially when it comes to evaluating lower-rated rides.
