@@ -1,12 +1,14 @@
 # Overall Discussion
 ## Improvements & Further Exploration
-One area we could explored was Principle Component Analysis (PCA) of our dataset. We could have used PCA to reduce the dimensionality of the data, eliminating correlation between the features (e.g. Top speed and height). This would have helped in both the modeling for the K-means clustering and the Gradient Boosting predictions.
+One area we could explored was Principle Component Analysis (PCA) of our dataset. Utilizing PCA would have allowed us to reduce the dimensionality of the data, eliminating correlation between the features (e.g. Top speed and height). This would have aided in both the modeling for the K-means clustering and the Gradient Boosting predictions.
 
-However, a PCA analysis would have also reduced in the interpretability of our results, which is important when we work with a supplier in order to specify the requirements for a ride.
+However, a PCA analysis would have also reduced the interpretability of our results, which is important when we work with a supplier in order to specify the requirements for a ride.
 
 # K-means Discussion
 ## Was K-means a good choice?
-The K-means method worked well for finding our relationships and for ease of interpretability. This was key for our project as these were the two factors we truly needed for our presentation. We were also able to find interesting results because of the clustering, like how the family/child coasters remain a mainstay of many amusement parks because of their appeal to a large selection of customers. 
+The K-means method facilitated the extrapolation of relationships between features and improved interpretability. This was key for our project as these were two factors we needed for our presentation. 
+
+We also found interesting results through clustering, like how the family/child coasters remain a mainstay of many amusement parks because of their appeal to a large selection of customers.
 
 # Gradient Boosting Discussion
 ## Was Gradient Boosting a good choice?
