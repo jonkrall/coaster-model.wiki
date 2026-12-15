@@ -4,7 +4,9 @@ We believed K-means clustering would be effective method of finding the coaster 
  
 # Gradient Boosting
 ## Why was Gradient Boosting chosen?
+For supervised learning regression models, we first had to decided between linear regression and tree-based models. Out of these two, tree based models seemed better for this application, since the data is expected to be fairly nonlinear due to many of the features being converted from categorical variables.
 
+Out of the two tree based models, gradient boosting was chosen because there were only ~10 features that we could utilize in our dataset. For a random forest model, generally a subset of sqrt(n) features are used for each tree, which would have been 3 per tree. This seemed like it would not have been enough features to achieve the complexity of the data, so gradient boosted was used instead.
 ## Methods
 ### Training/Test Split
 The data was split into training and test sets at a ratio of 2/3 training data, 1/3 test data
