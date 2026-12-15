@@ -11,4 +11,5 @@ Our project's objective is to create a new amusement park with a total of four r
 * [Data](https://github.com/jonkrall/coaster-model/wiki/Data)
 * [Techniques](https://github.com/jonkrall/coaster-model/wiki/Techniques)
 * [Methods](https://github.com/jonkrall/coaster-model/wiki/Methods)
+* [[Results]]
 * [Discussion](https://github.com/jonkrall/coaster-model/wiki/Discussion)
